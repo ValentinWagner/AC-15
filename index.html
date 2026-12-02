@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071426">
+<title>Actividad 15 | Monitor EVA / SIMC</title>
+<style>
+:root{color-scheme:dark;--bg:#071426;--panel:#0e2037;--panel2:#122943;--line:#24415d;--ink:#edf5ff;--muted:#9bb0c7;--cyan:#47d7e8;--mint:#63e6b4;--amber:#ffc66b;--red:#ff7b84;--blue:#7da8ff;--radius:18px;--shadow:0 18px 45px #02091570}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -15%,#12385a 0,transparent 38%),var(--bg);font:15px/1.5 Inter,ui-sans-serif,system-ui,"Segoe UI",sans-serif;color:var(--ink)}button,select,input{font:inherit}button{cursor:pointer}.shell{max-width:1440px;margin:auto;padding:28px 32px 52px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:28px}.brand{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:.9rem}.logo{width:42px;height:42px;border:1px solid #3b6584;border-radius:14px;display:grid;place-items:center;color:var(--cyan);background:#102b45;font-size:1.15rem}.brand b{display:block;color:var(--ink);font-size:1rem}.live{display:flex;align-items:center;gap:9px;color:var(--mint);font-size:.86rem}.dot{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 14px var(--mint)}header.hero{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin:10px 0 28px}.eyebrow,.kicker{font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;color:var(--cyan);font-weight:750}.hero h1{font-size:clamp(2rem,4vw,3.25rem);line-height:1.08;letter-spacing:-.04em;margin:8px 0 10px}.hero p{color:var(--muted);margin:0;max-width:700px}.hero-tag{border:1px solid #31516e;background:#10243b;padding:10px 14px;border-radius:999px;color:#bbd3ec;white-space:nowrap;font-size:.83rem}.layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(360px,.9fr);gap:20px;align-items:start}.left,.right{display:grid;gap:20px}.panel{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(150deg,#112640f2,#0d1c30f2);box-shadow:var(--shadow);padding:22px}.section-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;margin-bottom:18px}.section-head h2{font-size:1.12rem;margin:2px 0}.section-head p{margin:4px 0 0;color:var(--muted);font-size:.9rem}.small-label{color:var(--muted);font-size:.77rem}.catalog-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.sensor-card{background:#0b1a2d;border:1px solid #213c56;border-radius:15px;padding:15px;min-width:0;position:relative;overflow:hidden}.sensor-card:before{content:"";position:absolute;width:90px;height:90px;border-radius:50%;right:-40px;top:-48px;background:var(--accent,#47d7e8);opacity:.08}.sensor-top{display:flex;align-items:center;gap:12px}.sensor-icon{width:40px;height:40px;border-radius:13px;background:#17344c;display:grid;place-items:center;font-size:1.15rem;color:var(--accent,var(--cyan))}.sensor-name{font-weight:700}.sensor-meta{font-size:.78rem;color:var(--muted)}.reading{margin:17px 0 12px;display:flex;align-items:baseline;gap:8px}.reading strong{font-size:1.85rem;line-height:1;letter-spacing:-.04em}.reading span{color:var(--muted);font-size:.87rem}.card-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px}.status{display:inline-flex;align-items:center;gap:6px;color:var(--mint);font-size:.77rem}.status.warn{color:var(--amber)}.add-btn,.primary,.secondary,.danger,.ghost{border:0;border-radius:10px;padding:9px 12px;font-weight:700;transition:.15s transform,.15s filter}.add-btn,.primary{background:var(--cyan);color:#052033}.add-btn:hover,.primary:hover{filter:brightness(1.08);transform:translateY(-1px)}.secondary{background:#183c55;color:#d9efff;border:1px solid #28516d}.secondary:hover,.ghost:hover{background:#204964}.danger{background:#4a2734;color:#ffd6da;border:1px solid #713746}.ghost{background:transparent;color:#c4d6e9;border:1px solid var(--line)}.event-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.event-card{display:flex;align-items:center;gap:12px;border:1px solid #263f59;background:#0b1a2d;border-radius:13px;padding:12px}.event-emoji{font-size:1.25rem;width:36px;text-align:center}.event-info{min-width:0;flex:1}.event-info b{display:block;font-size:.88rem}.event-info span{font-size:.76rem;color:var(--muted)}.event-card .add-btn{padding:7px 10px}.summary-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px}.metric{border:1px solid #25415d;background:#0b1a2d;border-radius:13px;padding:12px 14px}.metric span{color:var(--muted);display:block;font-size:.74rem}.metric b{font-size:1.3rem}.filters{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-bottom:14px}.filters select,.filters input{min-width:0;background:#0a192a;color:var(--ink);border:1px solid #29445e;border-radius:9px;padding:8px 10px}.filters label{font-size:.77rem;color:var(--muted)}.grouped{display:grid;gap:9px}.group-row{display:grid;grid-template-columns:1fr auto;gap:8px 14px;border:1px solid #263f59;background:#0a192a;border-radius:12px;padding:12px 14px}.group-row b{font-size:.9rem}.group-row .count{color:var(--cyan);font-weight:750;font-size:.83rem}.group-row .details{grid-column:1/-1;color:var(--muted);font-size:.8rem}.empty{border:1px dashed #34516c;border-radius:13px;padding:24px;text-align:center;color:var(--muted)}.empty b{display:block;color:#dceaff;margin-bottom:4px}.history-wrap{max-height:440px;overflow:auto}.history-table{width:100%;border-collapse:collapse;font-size:.8rem}.history-table th{text-align:left;color:#91a9c3;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;padding:9px 7px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#0e2037}.history-table td{padding:10px 7px;border-bottom:1px solid #203950;vertical-align:top}.history-table td:nth-child(3){color:var(--muted)}.kind{font-size:.69rem;padding:3px 7px;border-radius:99px;background:#15384a;color:#82e5f0}.kind.event{background:#45351d;color:#ffd285}.remove{background:none;border:0;color:#9ab0c5;font-size:1rem;padding:2px 5px}.remove:hover{color:var(--red)}.history-actions{display:flex;gap:8px;flex-wrap:wrap}.hint{font-size:.78rem;color:var(--muted);margin-top:12px}.note{border-left:3px solid var(--cyan);padding:2px 0 2px 12px;color:var(--muted);font-size:.82rem}.footer{margin-top:22px;text-align:center;color:#7089a4;font-size:.76rem}@media(max-width:980px){.layout{grid-template-columns:1fr}.right{grid-template-columns:1fr 1fr}.right .panel:first-child{grid-column:1/-1}}@media(max-width:650px){.shell{padding:18px 14px 34px}.topbar{align-items:flex-start}.hero{display:block!important}.hero-tag{display:inline-block;margin-top:16px}.catalog-grid,.event-list{grid-template-columns:1fr}.right{grid-template-columns:1fr}.right .panel:first-child{grid-column:auto}.panel{padding:17px}.history-table th:nth-child(3),.history-table td:nth-child(3){display:none}.summary-grid{gap:7px}.metric{padding:10px}.metric b{font-size:1.1rem}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="topbar">
+    <div class="brand"><div class="logo">◈</div><div><b>Centro de monitoreo</b><span>EVA · SIMC · Actividad 15</span></div></div>
+    <div class="live"><i class="dot"></i> Panel interactivo</div>
+  </div>
+  <header class="hero">
+    <div><div class="eyebrow">Sensores y eventos · registro local</div><h1>Historial de monitoreo</h1><p>Seleccioná lecturas y eventos para armar una bitácora. El reporte se agrupa automáticamente y el historial queda guardado en este navegador.</p></div>
+    <div class="hero-tag">Actividad 15 · Estado y listas</div>
+  </header>
+  <main class="layout">
+    <div class="left">
+      <section class="panel">
+        <div class="section-head"><div><div class="kicker">Lecturas disponibles</div><h2>Seleccionar sensores</h2><p>Agregá una lectura actual al historial para incluirla en el reporte.</p></div><span class="small-label">Datos de demostración</span></div>
+        <div id="sensor-catalog" class="catalog-grid"></div>
+      </section>
+      <section class="panel">
+        <div class="section-head"><div><div class="kicker">Bitácora operativa</div><h2>Eventos recientes</h2><p>Sumá avisos o acciones para agruparlos junto con las lecturas.</p></div></div>
+        <div id="event-catalog" class="event-list"></div>
+      </section>
+      <section class="panel">
+        <div class="section-head"><div><div class="kicker">Datos acumulados</div><h2>Historial seleccionado</h2><p>Los registros se conservan al recargar la página.</p></div><div class="history-actions"><button class="secondary" id="export-btn">Exportar CSV</button><button class="danger" id="clear-btn">Vaciar</button></div></div>
+        <div class="history-wrap" id="history-wrap"></div>
+        <div class="hint">Cada selección guarda el tipo, el valor o detalle y la fecha y hora en que se agregó.</div>
+      </section>
+    </div>
+    <div class="right">
+      <section class="panel">
+        <div class="section-head"><div><div class="kicker">Resumen automático</div><h2>Reporte agrupado</h2><p>Elegí cómo reunir los registros del historial.</p></div></div>
+        <div class="summary-grid"><div class="metric"><span>Registros</span><b id="m-total">0</b></div><div class="metric"><span>Lecturas</span><b id="m-sensors">0</b></div><div class="metric"><span>Eventos</span><b id="m-events">0</b></div></div>
+        <div class="filters"><label for="group-by">Agrupar por</label><select id="group-by"><option value="label">Sensor o evento</option><option value="kind">Categoría</option><option value="date">Día</option></select></div>
+        <div id="group-report" class="grouped"></div>
+        <p class="hint">Para sensores se informa el promedio, mínimo y máximo de las lecturas seleccionadas. Para eventos se muestra la cantidad registrada.</p>
+      </section>
+      <section class="panel">
+        <div class="section-head"><div><div class="kicker">Consulta</div><h2>Filtrar historial</h2><p>El reporte usa solo los registros visibles.</p></div></div>
+        <div class="filters"><label for="filter-kind">Tipo</label><select id="filter-kind"><option value="all">Todos</option><option value="sensor">Sensores</option><option value="event">Eventos</option></select><label for="filter-date">Fecha</label><input id="filter-date" type="date"></div>
+        <button class="ghost" id="reset-filters">Limpiar filtros</button>
+      </section>
+      <section class="panel"><div class="section-head"><div><div class="kicker">Alcance</div><h2>Prototipo académico</h2></div></div><div class="note">Los nombres, valores y avisos son datos ficticios de demostración. La aplicación no se conecta a sensores reales ni a servidores.</div></section>
+    </div>
+  </main>
+  <div class="footer">HTML5 · CSS3 · JavaScript Vanilla · almacenamiento local del navegador</div>
+</div>
+<script>
+'use strict';
+const sensors=[
+ {id:'temp',name:'Temperatura ambiente',device:'Nodo EVA-01 · Aula',value:24.6,unit:'°C',icon:'◉',status:'Normal',accent:'#ffb967'},
+ {id:'humidity',name:'Humedad relativa',device:'Nodo EVA-01 · Aula',value:58,unit:'%',icon:'◌',status:'Normal',accent:'#55c9ff'},
+ {id:'light',name:'Iluminación',device:'Nodo SIMC-02 · Laboratorio',value:426,unit:'lx',icon:'☼',status:'Normal',accent:'#ffe083'},
+ {id:'co2',name:'Calidad del aire (CO₂)',device:'Nodo SIMC-02 · Laboratorio',value:1180,unit:'ppm',icon:'⌁',status:'Revisar',accent:'#a990ff',warning:true}
+];
+const events=[
+ {id:'threshold',name:'Umbral superado',detail:'CO₂ por encima del valor recomendado',icon:'⚠',category:'Alerta'},
+ {id:'calibration',name:'Sensor calibrado',detail:'Nodo EVA-01 · ajuste completado',icon:'⟳',category:'Mantenimiento'},
+ {id:'connection',name:'Conexión restablecida',detail:'Nodo SIMC-02 · enlace activo',icon:'↗',category:'Conectividad'},
+ {id:'inspection',name:'Inspección programada',detail:'Laboratorio · revisión pendiente',icon:'✓',category:'Operación'}
+];
+const STORAGE_KEY='actividad15_eva_simc_historial_v1';
+let history=[];
+try{const saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]');if(Array.isArray(saved))history=saved.filter(x=>x&&typeof x==='object'&&x.id&&x.timestamp)}catch{history=[]}
+const byId=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function save(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(history))}catch{alert('No se pudo guardar en el almacenamiento local del navegador.')}}
+function formatDate(iso){return new Date(iso).toLocaleString('es-AR',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'})}
+function addSensor(id){const s=sensors.find(x=>x.id===id);if(!s)return;history.unshift({id:crypto.randomUUID?crypto.randomUUID():String(Date.now()+Math.random()),kind:'sensor',label:s.name,device:s.device,value:s.value,unit:s.unit,timestamp:new Date().toISOString()});save();render()}
+function addEvent(id){const e=events.find(x=>x.id===id);if(!e)return;history.unshift({id:crypto.randomUUID?crypto.randomUUID():String(Date.now()+Math.random()),kind:'event',label:e.name,device:e.category,detail:e.detail,timestamp:new Date().toISOString()});save();render()}
+function renderCatalog(){byId('sensor-catalog').innerHTML=sensors.map(s=>`<article class="sensor-card" style="--accent:${s.accent}"><div class="sensor-top"><div class="sensor-icon">${s.icon}</div><div><div class="sensor-name">${esc(s.name)}</div><div class="sensor-meta">${esc(s.device)}</div></div></div><div class="reading"><strong>${s.value}</strong><span>${esc(s.unit)}</span></div><div class="card-bottom"><span class="status ${s.warning?'warn':''}"><i class="dot" style="background:${s.warning?'var(--amber)':'var(--mint)'};box-shadow:none"></i>${esc(s.status)}</span><button class="add-btn" data-sensor="${esc(s.id)}">＋ Agregar</button></div></article>`).join('');
+byId('event-catalog').innerHTML=events.map(e=>`<article class="event-card"><div class="event-emoji">${e.icon}</div><div class="event-info"><b>${esc(e.name)}</b><span>${esc(e.detail)}</span></div><button class="add-btn" data-event="${esc(e.id)}" aria-label="Agregar ${esc(e.name)}">＋</button></article>`).join('')}
+function visibleRecords(){const kind=byId('filter-kind').value,date=byId('filter-date').value;return history.filter(x=>(kind==='all'||x.kind===kind)&&(!date||x.timestamp.slice(0,10)===date))}
+function renderHistory(records){const wrap=byId('history-wrap');if(!records.length){wrap.innerHTML='<div class="empty"><b>El historial está vacío</b>Agregá sensores o eventos para generar el reporte.</div>';return}wrap.innerHTML=`<table class="history-table"><thead><tr><th>Tipo</th><th>Registro</th><th>Fecha y hora</th><th></th></tr></thead><tbody>${records.map(x=>`<tr><td><span class="kind ${x.kind==='event'?'event':''}">${x.kind==='sensor'?'Sensor':'Evento'}</span></td><td><b>${esc(x.label)}</b><br><span class="small-label">${esc(x.kind==='sensor'?`${x.value} ${x.unit} · ${x.device}`:`${x.device} · ${x.detail}`)}</span></td><td>${formatDate(x.timestamp)}</td><td><button class="remove" data-remove="${esc(x.id)}" aria-label="Quitar del historial">×</button></td></tr>`).join('')}</tbody></table>`}
+function renderReport(records){const groups=new Map();const field=byId('group-by').value;for(const x of records){const key=field==='kind'?(x.kind==='sensor'?'Sensores':'Eventos'):field==='date'?x.timestamp.slice(0,10):x.label;if(!groups.has(key))groups.set(key,[]);groups.get(key).push(x)}const target=byId('group-report');if(!groups.size){target.innerHTML='<div class="empty">Todavía no hay registros para resumir.</div>';return}target.innerHTML=[...groups.entries()].map(([key,items])=>{const readings=items.filter(x=>x.kind==='sensor'&&Number.isFinite(Number(x.value)));let detail;if(readings.length){const vals=readings.map(x=>Number(x.value)),unit=readings[0].unit;const avg=vals.reduce((a,b)=>a+b,0)/vals.length;detail=`Promedio: ${avg.toLocaleString('es-AR',{maximumFractionDigits:2})} ${esc(unit)} · Mín.: ${Math.min(...vals)} · Máx.: ${Math.max(...vals)}${items.length>readings.length?` · ${items.length-readings.length} evento(s)`:''}`}else detail=`${items.length} evento(s) registrado(s)`;return `<div class="group-row"><b>${esc(key)}</b><span class="count">${items.length} registro(s)</span><div class="details">${detail}</div></div>`}).join('')}
+function render(){const records=visibleRecords();byId('m-total').textContent=records.length;byId('m-sensors').textContent=records.filter(x=>x.kind==='sensor').length;byId('m-events').textContent=records.filter(x=>x.kind==='event').length;renderHistory(records);renderReport(records)}
+document.addEventListener('click',e=>{const sensor=e.target.closest('[data-sensor]'),event=e.target.closest('[data-event]'),remove=e.target.closest('[data-remove]');if(sensor)addSensor(sensor.dataset.sensor);if(event)addEvent(event.dataset.event);if(remove){history=history.filter(x=>x.id!==remove.dataset.remove);save();render()}});
+byId('group-by').addEventListener('change',render);byId('filter-kind').addEventListener('change',render);byId('filter-date').addEventListener('change',render);byId('reset-filters').addEventListener('click',()=>{byId('filter-kind').value='all';byId('filter-date').value='';render()});byId('clear-btn').addEventListener('click',()=>{if(!history.length)return;if(confirm('¿Querés borrar todos los registros del historial?')){history=[];save();render()}});
+byId('export-btn').addEventListener('click',()=>{const records=visibleRecords();if(!records.length){alert('No hay registros visibles para exportar.');return}const rows=[['tipo','registro','dispositivo_categoria','valor','unidad','detalle','fecha_hora'],...records.map(x=>[x.kind==='sensor'?'Sensor':'Evento',x.label,x.device,x.value??'',x.unit??'',x.detail??'',formatDate(x.timestamp)])];const csv='\ufeff'+rows.map(row=>row.map(cell=>`"${String(cell).replaceAll('"','""')}"`).join(';')).join('\r\n');const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));link.download='reporte-eva-simc.csv';link.click();URL.revokeObjectURL(link.href)});
+renderCatalog();render();
+</script>
+</body>
+</html>
